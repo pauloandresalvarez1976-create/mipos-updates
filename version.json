@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "fecha": "2026-06-17",
+  "changelog": [
+    "🎉 Primera versión oficial de MiPOS",
+    "🖨 Impresión térmica con configuración de fuente, márgenes y contraste",
+    "👤 Sistema de usuarios con PIN individual",
+    "🔒 Cerrar sesión y cambio de usuario",
+    "📋 Ticket de cierre de día mejorado",
+    "⚡ Botón Apagar desde el menú lateral"
+  ]
+}
